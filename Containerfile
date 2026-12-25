@@ -4,7 +4,7 @@ COPY build_files /
 
 # Base Image
 # quay.io/fedora/fedora-toolbox:43-aarch64
-FROM quay.io/fedora/fedora-toolbox@sha256:f36fcda6b5923daeef8624873cba2762968caef01c3f280fc982308c4532634e AS builder
+FROM quay.io/fedora/fedora-toolbox@sha256:04e42272db0691f164f42548b6efccb3e740962aa83d2e47c9e98bc88515538c AS builder
 
 # Build container
 RUN --mount=type=cache,dst=/var/cache \
